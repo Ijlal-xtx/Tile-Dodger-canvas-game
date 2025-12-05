@@ -1,0 +1,76 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+#canvas {
+  background-color: #f4ffcd;
+  display: block; /* removes scrollbars */
+  margin: 0;
+  padding: 0;
+}
+#gameOverScreen {
+  z-index: 999;
+  background-color: rgb(27, 26, 26);
+  padding: 40px;
+  font-size: 2rem;
+  box-shadow: 5px 5px 5px black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 15px;
+  position: fixed;
+  color: white;
+  top: 50%;
+  left: 50%;
+  min-width: 50vw;
+  min-height: 50vh;
+  transform: translate(-50%, -50%);
+  display: none;
+}
+#restartBtn {
+  font-size: 1.3rem;
+  padding: 10px 30px;
+  cursor: pointer;
+}
+#startScreen {
+  z-index: 999;
+  background-color: rgb(27, 26, 26);
+  box-shadow: 5px 5px 5px black;
+  padding: 40px;
+  font-size: 1.3rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 30px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  min-width: 50vw;
+  color: white;
+  min-height: 50vh;
+  transform: translate(-50%, -50%);
+  line-height: 30px;
+  font-weight: bold;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#startBtn {
+  font-size: 1.3rem;
+  padding: 10px 30px;
+  cursor: pointer;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#prevBestScore {
+  color: rgb(137, 137, 255);
+}
+#bestTime{
+  color: greenyellow;
+}
